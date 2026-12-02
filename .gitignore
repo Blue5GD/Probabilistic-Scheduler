@@ -2,3 +2,11 @@ __pycache__/
 *.py[cod]
 .DS_Store
 .vscode/
+
+# Local authoritative request matrix (keep on disk, do not commit)
+PFT 25-26 Request Matrix.pdf
+
+# Root-level CSV dumps if someone runs the bank builder from CWD by mistake
+/bank_course_stats.csv
+/bank_course_period_availability.csv
+/bank_extremes_*.txt
