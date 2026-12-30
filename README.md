@@ -1,5 +1,10 @@
 # Dirichlet-Multinomial-School-Scheduler
 
+> [!IMPORTANT]
+> **Original science fair version.** After the fairs, I found errors in the course request matrix and bugs in how the program counted conflicts, ranked backups and reported full-year courses. This branch preserves the original code and results. See the [corrected version and 10,000-schedule comparison](https://github.com/Blue5GD/Probabilistic-Scheduler/tree/fix/matrix-corrections-and-bugfixes#corrected-results) for the follow-up.
+>
+> The original chi-square tests did not detect a difference. With only 21 responses, large p-values do not establish that the predictions were accurate.
+
 I built this tool to investigate whether a probabilistic approach could be used to generate better high school master schedules and estimate the likelihood that students receive the courses they request.
 
 This was a science fair project I made in 12th grade. The project won 1st place in the Mathematics category at the Louisiana state competition and 3rd place in the Mathematics & Systems Software category at the Greater New Orleans regional competition, along with a few special awards.
